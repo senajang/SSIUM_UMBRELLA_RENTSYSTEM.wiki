@@ -19,4 +19,5 @@
 2. 우산 대여 및 반납
 3. 본인이 위치한 지역의 현재 날씨 표기기능 & 원하는 지역의 날씨를 검색하여 표기하는 기능
 
-##USECASE DIAGRAM
+## USECASE DIAGRAM
+![](https://user-images.githubusercontent.com/57481411/147445461-99219cf2-d3e5-4a89-a84f-e716e5c51434.png)
